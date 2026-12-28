@@ -1,0 +1,59 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Os Primeiros — III. A cidade sem barulho",
+  "color": "gold"
+ },
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "O Vigia tinha entendido uma coisa: se o perigo vinha do céu, o lugar mais seguro era debaixo da terra. Todos cavaram com ele, um inverno inteiro e depois mais outro, até uma fundura onde a luz não chegava. E lá embaixo construíram uma cidade."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Com medo de serem ouvidos, aprenderam a viver em silêncio. Usavam fogo azul, que ilumina pouco, e cobriam o chão de lã, para abafar os passos. Até as crianças aprendiam a rir com a mão na boca."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Durante muito tempo, o silêncio protegeu a cidade. Mas um dia morreu alguém, e foi preciso fazer o primeiro enterro. Na manhã seguinte, a cova estava coberta por um mato preto, salpicado de azul, que se mexia devagar, como se respirasse."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "O Vigia arrancou tudo com as próprias mãos, mas no outro dia o mato estava lá de novo, e maior. A cada enterro, ele crescia mais um pouco. E, quando alguém chorava, ele se esticava na direção do choro, como raiz procurando água."
+   },
+   "width": 320
+  }
+ ],
+ "pause": false,
+ "columns": 2,
+ "actions": [
+  {
+   "label": {
+    "text": "Voltar"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "laglegal_mobs:chapter_2"
+   }
+  },
+  {
+   "label": {
+    "text": "Continuar"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "laglegal_mobs:chapter_4"
+   }
+  }
+ ]
+}

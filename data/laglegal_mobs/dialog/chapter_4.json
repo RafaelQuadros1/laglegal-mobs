@@ -1,0 +1,73 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Os Primeiros — IV. O último a entrar",
+  "color": "gold"
+ },
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Os anos foram passando, e o mato foi tomando as ruas e as casas. Até que chegou o dia em que havia mais mato do que gente na cidade."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "O único jeito era voltar para a superfície. Só que o mato escutava tudo, e tanta gente subindo a escada ao mesmo tempo faria barulho demais. O Vigia percebeu isso antes dos outros e foi falar com a Cartógrafa."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "— Vão na frente — ele disse. — Não falem nada e não olhem para trás.\nA Cartógrafa segurou o braço dele. — E você?\n— Eu entro depois. Eu sempre entro depois."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Então ele foi para o outro lado da cidade, bateu a espada no escudo e gritou o mais alto que pôde. O mato inteiro correu para cima dele, e a escada ficou livre."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "A Cartógrafa subiu com os outros, ouvindo o amigo gritar lá embaixo. Aos poucos, a voz dele foi mudando. Ficou grossa, ficou enorme, até não parecer mais voz de gente."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Hoje vocês o chamam de Warden. Ele continua lá embaixo, no escuro. Já não tem olhos, então fica escutando, à espera de que o último entre."
+   },
+   "width": 320
+  }
+ ],
+ "pause": false,
+ "columns": 2,
+ "actions": [
+  {
+   "label": {
+    "text": "Voltar"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "laglegal_mobs:chapter_3"
+   }
+  },
+  {
+   "label": {
+    "text": "Continuar"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "laglegal_mobs:chapter_5"
+   }
+  }
+ ]
+}

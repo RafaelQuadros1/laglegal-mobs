@@ -1,0 +1,1 @@
+{"criteria": {"found": {"trigger": "minecraft:location", "conditions": {"player": {"type": "minecraft:entity_properties", "entity": "this", "predicate": {"minecraft:location": {"biomes": "minecraft:nether_wastes", "dimension": "minecraft:the_nether"}}}}}}, "rewards": {"function": "laglegal_mobs:explore/biome/nether_wastes"}}

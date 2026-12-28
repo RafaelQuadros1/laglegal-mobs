@@ -1,0 +1,62 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Os Primeiros — V. Os que esqueceram",
+  "color": "gold"
+ },
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Quem subiu viu o sol de novo, mas o medo tinha subido junto. E esse medo foi roendo a memória deles, como traça rói pano. Primeiro esqueceram os caminhos. Depois, como se faziam as coisas. Por fim, esqueceram os próprios nomes."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "A Cartógrafa percebeu que logo esqueceria também. Por isso desceu uma última vez, sozinha, e guardou numa pedra tudo o que eles sabiam fazer. Dizem que a pedra ainda está lá embaixo e que responde a quem for forte."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Os outros ficaram aqui em cima e, com o tempo, viraram... nós, os aldeões. Hrmm. A gente já não sabe fazer uma picareta. Só sabe trocar."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Mas um costume ficou. Quando o sol se põe, a gente corre para dentro, fecha a porta e conta quem entrou. Ninguém nos ensinou a fazer isso, e ninguém sabe dizer por que faz."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "E toda noite, viajante, quando a gente termina de contar, fica faltando um."
+   },
+   "width": 320
+  }
+ ],
+ "pause": false,
+ "columns": 2,
+ "actions": [
+  {
+   "label": {
+    "text": "Voltar"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "laglegal_mobs:chapter_4"
+   }
+  },
+  {
+   "label": {
+    "text": "Fechar"
+   }
+  }
+ ]
+}

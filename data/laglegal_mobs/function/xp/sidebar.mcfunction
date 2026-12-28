@@ -1,0 +1,16 @@
+execute if score @s ll.slot matches 1 run function laglegal_mobs:xp/sb/1
+execute if score @s ll.slot matches 2 run function laglegal_mobs:xp/sb/2
+execute if score @s ll.slot matches 3 run function laglegal_mobs:xp/sb/3
+execute if score @s ll.slot matches 4 run function laglegal_mobs:xp/sb/4
+execute if score @s ll.slot matches 5 run function laglegal_mobs:xp/sb/5
+execute if score @s ll.slot matches 6 run function laglegal_mobs:xp/sb/6
+execute if score @s ll.slot matches 7 run function laglegal_mobs:xp/sb/7
+execute if score @s ll.slot matches 8 run function laglegal_mobs:xp/sb/8
+execute if score @s ll.slot matches 9 run function laglegal_mobs:xp/sb/9
+execute if score @s ll.slot matches 10 run function laglegal_mobs:xp/sb/10
+execute if score @s ll.slot matches 11 run function laglegal_mobs:xp/sb/11
+execute if score @s ll.slot matches 12 run function laglegal_mobs:xp/sb/12
+execute if score @s ll.slot matches 13 run function laglegal_mobs:xp/sb/13
+execute if score @s ll.slot matches 14 run function laglegal_mobs:xp/sb/14
+execute if score @s ll.slot matches 15 run function laglegal_mobs:xp/sb/15
+execute if score @s ll.slot matches 16 run function laglegal_mobs:xp/sb/16

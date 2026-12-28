@@ -1,0 +1,1 @@
+{"criteria": {"found": {"trigger": "minecraft:location", "conditions": {"player": {"type": "minecraft:entity_properties", "entity": "this", "predicate": {"minecraft:location": {"biomes": "minecraft:jagged_peaks", "dimension": "minecraft:overworld"}}}}}}, "rewards": {"function": "laglegal_mobs:explore/biome/jagged_peaks"}}

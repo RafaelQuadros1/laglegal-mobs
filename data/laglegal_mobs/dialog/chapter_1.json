@@ -1,0 +1,54 @@
+{
+ "type": "minecraft:notice",
+ "title": {
+  "text": "Os Primeiros — I. A praia",
+  "color": "gold"
+ },
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Senta aqui, o fogo ainda está alto. Essa história é comprida, e eu gosto de contar sem pressa."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Ela começa numa praia. Um punhado de gente acordou ali, na areia, como quem acorda de um sono comprido demais. Não tinham casa, não tinham nada nas mãos e não lembravam de onde tinham vindo."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Passaram o dia tentando entender que lugar era aquele. Quando o sol se pôs, ouviram ossos estalando e gemidos, e viram olhos vermelhos brilhando no meio do mato. Eram os monstros, que saem com a noite. Sem arma e sem teto, eles só puderam fugir."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Quando o dia nasceu, ninguém queria passar por aquilo de novo. Então trabalharam juntos até o sol baixar e, na segunda noite, já tinham paredes em volta e um teto em cima."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Um dos rapazes, porém, ainda ficava do lado de fora. Ele acendia tochas em volta da casa, para que ninguém se perdesse na volta, e só entrava depois de contar todo mundo lá dentro. Por isso passaram a chamá-lo de Vigia."
+   },
+   "width": 320
+  }
+ ],
+ "pause": false,
+ "action": {
+  "label": {
+   "text": "Continuar"
+  },
+  "action": {
+   "type": "minecraft:show_dialog",
+   "dialog": "laglegal_mobs:chapter_2"
+  }
+ }
+}

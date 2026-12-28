@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "elite": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:nbt": "{Tags:[\"ll.elite\"]}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "laglegal_mobs:xp/elite"
+  }
+}

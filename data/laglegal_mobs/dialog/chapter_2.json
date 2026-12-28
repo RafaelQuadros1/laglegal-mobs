@@ -1,0 +1,73 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Os Primeiros — II. A noite dos quatro",
+  "color": "gold"
+ },
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "O Vigia tinha uma grande amiga, uma moça que vivia com os dedos sujos de carvão, de tanto desenhar mapas. Era a Cartógrafa. Ele iluminava os caminhos, e ela os desenhava no papel, para que ninguém os esquecesse."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Com os dois cuidando dos caminhos, os anos passaram tranquilos, como um rio manso. A casa de terra virou vila, a vila ganhou muralha, e havia tanto diamante que até as enxadas eram feitas dele. Ninguém mais tinha medo do escuro."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Foi numa dessas noites tranquilas que o céu se abriu. Um facho de luz branca desceu das nuvens até o chão. Não veio trovão nenhum, só um zumbido tão forte que doía nos dentes. Trinta pessoas subiram na muralha para ver o que era."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Então a luz começou a andar, bem devagar, como se procurasse alguém. Por onde ela passava, as tochas se apagavam e a terra ficava lisa feito vidro. E quem ela tocava era levado para o alto, para dentro do clarão, sem dar um grito."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Das trinta pessoas, só quatro voltaram, e nenhuma quis contar o que viu. Aquela luz tem um nome, mas até hoje ninguém fala em voz alta. Temos medo de que ela escute e volte."
+   },
+   "width": 320
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "O Vigia também não disse nada. Olhou para o céu, depois olhou para o chão, e foi buscar a picareta."
+   },
+   "width": 320
+  }
+ ],
+ "pause": false,
+ "columns": 2,
+ "actions": [
+  {
+   "label": {
+    "text": "Voltar"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "laglegal_mobs:chapter_1"
+   }
+  },
+  {
+   "label": {
+    "text": "Continuar"
+   },
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "laglegal_mobs:chapter_3"
+   }
+  }
+ ]
+}
